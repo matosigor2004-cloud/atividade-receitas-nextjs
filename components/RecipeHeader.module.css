@@ -1,0 +1,10 @@
+.header { background: #fffefa; border-bottom: 1px solid var(--linha); position: relative; z-index: 5; }
+.inner { max-width: 1240px; margin: 0 auto; padding: 0 30px; height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 11px; font-family: Georgia, 'Times New Roman', serif; font-size: 27px; font-weight: bold; letter-spacing: -.9px; color: #213d2c; text-decoration: none; }
+.mark { height: 41px; width: 41px; background: #233c31; color: white; display: inline-flex; justify-content: center; align-items: center; border-radius: 12px; font-size: 28px; font-style: italic; }
+.mark span { color: #f0a47e; }
+.period { color: var(--laranja); }
+.nav { display: flex; gap: 36px; align-items: center; font-size: 13px; font-weight: bold; color: #506056; }
+.nav a { text-decoration: none; transition: color .2s; }
+.nav a:hover { color: var(--laranja); }
+@media(max-width: 650px) { .inner { height: 72px; padding: 0 19px; } .brand { font-size: 21px; } .mark { width: 34px; height: 34px; font-size: 23px; } .nav { gap: 17px; font-size: 12px; } .nav a:last-child { display: none; } }

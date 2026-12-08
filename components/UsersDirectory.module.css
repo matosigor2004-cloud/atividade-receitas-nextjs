@@ -1,0 +1,19 @@
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px; border: 1px solid #e5ebf1; background: #fff; border-radius: 13px; box-shadow: 0 5px 20px #122b3905; }
+.searchGroup { width: min(100%, 450px); display: flex; align-items: center; position: relative; }
+.searchIcon { position: absolute; left: 13px; top: 50%; transform: translateY(-56%); font-size: 27px; color: #7995a4; pointer-events: none; line-height: 1; }
+.searchGroup input { width: 100%; outline: none; padding: 13px 14px 13px 41px; border: 1px solid #e4eaf1; border-radius: 9px; background: #f9fbfd; color: #21384e; font-size: 13px; }
+.searchGroup input:focus { border-color: #63cfd4; box-shadow: 0 0 0 3px #36b9bd1a; }
+.searchGroup input::placeholder { color: #9aabba; }
+.filters { display: flex; gap: 9px; }
+.filters select { max-width: 175px; padding: 13px 25px 13px 13px; border-radius: 9px; border: 1px solid #e4eaf1; background: #f9fbfd; color: #314961; font-size: 12px; outline: none; }
+.filters select:focus { border-color: #63cfd4; }
+.resultsLine { padding: 21px 2px 19px; display: flex; gap: 4px; align-items: center; color: #7b8da0; font-size: 12px; }
+.resultsLine strong { color: #193f58; }
+.resultsLine span { color: #93a4b4; margin-left: auto; font-size: 11px; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.emptyState { text-align: center; border-radius: 12px; background: white; border: 1px dashed #c6d9dd; padding: 52px 20px; }
+.emptyState strong { color: #2b445e; font-size: 18px; }
+.emptyState p { color: #7c8da1; font-size: 14px; }
+.emptyState button { margin-top: 9px; background: #143b50; color: white; border: 0; border-radius: 8px; padding: 12px 17px; }
+@media (max-width: 1020px) { .grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .toolbar { flex-wrap: wrap; } .searchGroup { flex: 1; min-width: 270px; max-width: none; } }
+@media (max-width: 650px) { .grid { grid-template-columns: 1fr; } .toolbar { flex-direction: column; align-items: stretch; } .searchGroup { width: 100%; min-width: 0; } .filters { width: 100%; } .filters select { flex: 1; min-width: 0; max-width: none; } .resultsLine span { display: none; } }
